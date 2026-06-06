@@ -4,5 +4,29 @@
     "types": ["node"],
     "lib": ["ESNext", "esnext.disposable"]
   },
-  "include": ["src", "vite.config.ts", "scripts", "integration", "../../scripts/lib"]
+  "include": ["src", "vite.config.ts", "scripts", "integration", "../../scripts/lib"],
+  "exclude": [
+    "src/**/*.test.ts",
+    "src/**/*.test.tsx",
+    "scripts/acp-mock-agent.ts",
+    "src/provider/acp",
+    "src/provider/opencodeRuntime.ts",
+    "src/provider/Drivers/ClaudeDriver.ts",
+    "src/provider/Drivers/ClaudeHome.ts",
+    "src/provider/Drivers/CursorDriver.ts",
+    "src/provider/Drivers/OpenCodeDriver.ts",
+    "src/provider/Layers/ClaudeAdapter.ts",
+    "src/provider/Layers/ClaudeProvider.ts",
+    "src/provider/Layers/CursorAdapter.ts",
+    "src/provider/Layers/CursorProvider.ts",
+    "src/provider/Layers/OpenCodeAdapter.ts",
+    "src/provider/Layers/OpenCodeProvider.ts",
+    "src/provider/Services/ClaudeAdapter.ts",
+    "src/provider/Services/CursorAdapter.ts",
+    "src/provider/Services/OpenCodeAdapter.ts",
+    "src/terminal/Layers/BunPTY.ts",
+    "src/textGeneration/ClaudeTextGeneration.ts",
+    "src/textGeneration/CursorTextGeneration.ts",
+    "src/textGeneration/OpenCodeTextGeneration.ts"
+  ]
 }

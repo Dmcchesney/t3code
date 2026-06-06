@@ -1,47 +1,26 @@
-# T3 Code
+# Mr. Z Workspace T3 Fork
 
-T3 Code is a minimal web GUI for coding agents (currently Codex, Claude, Cursor, and OpenCode, more coming soon).
+This fork is the Mr. Z workspace exploration branch built from T3 Code. The active runtime is Codex-only while we reshape the app into a teacher-focused workspace with education integrations.
 
 ## Installation
 
 > [!WARNING]
-> T3 Code currently supports Codex, Claude, Cursor, and OpenCode.
-> Install and authenticate at least one provider before use:
+> This fork currently supports Codex only.
+> Install and authenticate Codex before use:
 >
 > - Codex: install [Codex CLI](https://developers.openai.com/codex/cli) and run `codex login`
-> - Claude: install [Claude Code](https://claude.com/product/claude-code) and run `claude auth login`
-> - Cursor: install [Cursor CLI](https://cursor.com/cli) and run `cursor-agent login`
-> - OpenCode: install [OpenCode](https://opencode.ai) and run `opencode auth login`
 
-### Run without installing
+### Run locally
 
-```bash
-npx t3@latest
+```sh
+pnpm install
+T3CODE_NO_BROWSER=1 T3CODE_HOST=127.0.0.1 pnpm dev
 ```
 
-Tip: Use `npx t3@latest --help` for the full CLI reference.
+Default dev URLs:
 
-### Desktop app
-
-Install the latest version of the desktop app from [GitHub Releases](https://github.com/pingdotgg/t3code/releases), or from your favorite package registry:
-
-#### Windows (`winget`)
-
-```bash
-winget install T3Tools.T3Code
-```
-
-#### macOS (Homebrew)
-
-```bash
-brew install --cask t3-code
-```
-
-#### Arch Linux (AUR)
-
-```bash
-yay -S t3code-bin
-```
+- Web: `http://localhost:5733`
+- Server: `http://localhost:13773`
 
 ## Some notes
 

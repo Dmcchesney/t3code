@@ -1,22 +1,21 @@
 # Quick start
 
 ```bash
+pnpm install
+
 # Development (with hot reload)
-bun run dev
+pnpm dev
 
-# Desktop development
-bun run dev:desktop
+# Isolated development on a shifted port set
+T3CODE_DEV_INSTANCE=feature-xyz pnpm dev
 
-# Desktop development on an isolated port set
-T3CODE_DEV_INSTANCE=feature-xyz bun run dev:desktop
+# Server only
+pnpm dev:server
+
+# Web only
+pnpm dev:web
 
 # Production
-bun run build
-bun run start
-
-# Build a shareable macOS .dmg (arm64 by default)
-bun run dist:desktop:dmg
-
-# Or from any project directory after publishing:
-npx t3
+pnpm build
+pnpm start
 ```

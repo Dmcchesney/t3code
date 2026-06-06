@@ -13,7 +13,7 @@ Methods mirror the `NativeApi` interface defined in `@t3tools/contracts`:
 - `providers.respondToRequest`, `providers.stopSession`
 - `shell.openInEditor`, `server.getConfig`
 
-Codex is the only implemented provider. `claudeCode` is reserved in contracts/UI.
+Codex is the only active provider in the Mr. Z fork. Claude, Cursor, and OpenCode provider implementations are retained only as upstream reference material while the teacher workspace is reduced.
 
 ## Client transport
 

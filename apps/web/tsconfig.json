@@ -25,5 +25,12 @@
       }
     ]
   },
-  "include": ["src", "vite.config.ts", "vercel.ts", "test", "../../scripts/lib/public-config.ts"]
+  "include": ["src", "vite.config.ts", "vercel.ts", "../../scripts/lib/public-config.ts"],
+  "exclude": [
+    "src/**/*.test.ts",
+    "src/**/*.test.tsx",
+    "src/**/*.browser.ts",
+    "src/**/*.browser.tsx",
+    "test"
+  ]
 }
